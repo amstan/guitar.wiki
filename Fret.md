@@ -10,7 +10,7 @@
 ## Interconnects
 Each fret board will be self contained and will communicate via a bus to the main board.
 
-Pinout:
+### Pinout:
 * 5V -> LED
 * 3.3V -> MCU+logic
 * GND
@@ -26,3 +26,4 @@ Since all frets are on a bus, and nothing intrinsic about the wiring tells the m
 * Small board, should be cheap because of volume
 * 6x[ws2812 LEDs](http://www.alibaba.com/product-gs/654076392/5050_SMD_LED_WS2811_built_in.html)
 * 1x[MSP430G2452](http://www.digikey.ca/product-detail/en/MSP430G2452IRSA16R/296-28129-1-ND/2514242)
+* 1x[Connector](http://www.digikey.ca/product-detail/en/70AAJ-5-M0G/70AAJ-5-M0GTR-ND/2537924)
