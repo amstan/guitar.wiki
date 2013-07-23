@@ -12,13 +12,18 @@ Each fret board will be self contained and will communicate via a bus to the mai
 
 ### Pinout:
 * 5V -> LED
+* Noisy LED GND
 * 3.3V -> MCU+logic
 * GND
 * SDA - I2C
 * SCL - I2C
 
 ### Methods:
-Perhaps a long rail(capable of carrying about 4A for the lights) underneath the boards, and [contacts](http://www.digikey.ca/product-detail/en/70AAJ-5-M0G/70AAJ-5-M0GTR-ND/2537924) dropping from each of them to it.
+Perhaps a long rail(capable of carrying about 4A for the lights) underneath the boards, and [contacts](http://www.digikey.ca/product-detail/en/70AAJ-5-M0G/70AAJ-5-M0GTR-ND/2537924) dropping from each of them to it. $1/fret
+
+Long(all the way in the neck) 22AWG(7A) wires with single idc connectors: 6x[SMD Connectors](http://www.digikey.ca/product-detail/en/709176001422006/478-6141-1-ND/2344261)
+
+SMD header pins + Ribbon Cable(multiple wires for more current) + IDC Connectors.
 
 ### Enumeration
 Since all frets are on a bus, and nothing intrinsic about the wiring tells the mcus what position they're at, there's going to be a need for a routine where frets are activated in order and they'll save their position.
