@@ -35,5 +35,12 @@ Since all frets are on a bus, and nothing intrinsic about the wiring tells the m
 
 
 ##Hardware
+###Wood
+* Buy a piece of hardwood
+* Cut slot with a table saw/router(space for wires/components)
+* Make holes for screws, mount pcbs
+* Round the bottom
+
+###Mounting
 * [4-40thread 3/16"long 100qty	96640A052*	$6.79](http://www.mcmaster.com/#machine-screw-fasteners/=nr5k1a)
 * [Tap](http://www.leevalley.com/en/hardware/page.aspx?c=&p=40057&cat=3,41306,41330&ap=1)
