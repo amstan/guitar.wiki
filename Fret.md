@@ -32,3 +32,8 @@ Since all frets are on a bus, and nothing intrinsic about the wiring tells the m
 * Small board, should be cheap because of volume
 * 6x[ws2812 LEDs](http://www.alibaba.com/product-gs/654076392/5050_SMD_LED_WS2811_built_in.html)
 * 1x[MSP430G2452](http://www.digikey.ca/product-detail/en/MSP430G2452IRSA16R/296-28129-1-ND/2514242)
+
+
+##Hardware
+*[4-40thread 3/16"long 100qty	96640A052*	$6.79](http://www.mcmaster.com/#machine-screw-fasteners/=nr5k1a)
+*[Tap](http://www.leevalley.com/en/hardware/page.aspx?c=&p=40057&cat=3,41306,41330&ap=1)
