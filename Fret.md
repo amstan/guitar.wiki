@@ -42,6 +42,6 @@ Since all frets are on a bus, and nothing intrinsic about the wiring tells the m
 * Round the bottom
 
 ###Mounting
-* machine screws:[4-40thread 3/16"long 100qty	96640A052	$6.79](http://www.mcmaster.com/#machine-screw-fasteners/=nr5k1a)
+* machine screws:[4-40thread 3/8"long	100qty	96640A056	$5.17](http://www.mcmaster.com/#machine-screw-fasteners/=nr5waz)
 * tnuts:[100qty	90975A002	$10.29](http://www.mcmaster.com/#tee-nut-inserts/=nr5t0n)
 * [Tap](http://www.leevalley.com/en/hardware/page.aspx?c=&p=40057&cat=3,41306,41330&ap=1)
