@@ -28,12 +28,6 @@ SMD header pins + Ribbon Cable(multiple wires for more current) + IDC Connectors
 ### Enumeration
 Since all frets are on a bus, and nothing intrinsic about the wiring tells the mcus what position they're at, there's going to be a need for a routine where frets are activated in order and they'll save their position.
 
-## Partslist
-* Small board, should be cheap because of volume
-* 6x[ws2812 LEDs](http://www.alibaba.com/product-gs/654076392/5050_SMD_LED_WS2811_built_in.html)
-* 1x[MSP430G2452](http://www.digikey.ca/product-detail/en/MSP430G2452IRSA16R/296-28129-1-ND/2514242)
-
-
 ##Hardware
 ###Wood
 * Buy a piece of hardwood
