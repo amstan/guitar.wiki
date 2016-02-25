@@ -34,7 +34,3 @@ Since all frets are on a bus, and nothing intrinsic about the wiring tells the m
 * Cut slot with a table saw/router(space for wires/components)
 * Make holes for screws, mount pcbs
 * Round the bottom
-
-###Mounting
-* machine screws:[2-56thread 3/8"long	100qty	96640A025	$4.35](http://www.mcmaster.com/#machine-screw-fasteners/=nwsece)
-* [Tap](http://www.leevalley.com/en/hardware/page.aspx?c=&p=40057&cat=3,41306,41330&ap=1)
